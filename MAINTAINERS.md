@@ -12,7 +12,6 @@ Interested in becoming a maintainer? Start by [contributing](CONTRIBUTING.md).
 |------------|-----------|-------------|------------|
 | Huan Jiang | [seraphjiang](https://github.com/seraphjiang) | Amazon | Project lead, architecture |
 | Tao Liu | [Flyingliuhub](https://github.com/Flyingliuhub) | Amazon | Backend, integrations |
-| Yan Zeng | [zengyan-amazon](https://github.com/zengyan-amazon) | Amazon | Infrastructure, CI/CD |
 
 ## Emeritus
 
@@ -22,6 +21,7 @@ Interested in becoming a maintainer? Start by [contributing](CONTRIBUTING.md).
 | Lu Yu | [BionIT](https://github.com/BionIT) | Amazon |
 | Kristen Tian | [kristenTian](https://github.com/kristenTian) | Amazon |
 | Zhongnan Su | [zhongnansu](https://github.com/zhongnansu) | Amazon |
+| Yan Zeng | [zengyan-amazon](https://github.com/zengyan-amazon) | Amazon |
 
 ## Contact
 
